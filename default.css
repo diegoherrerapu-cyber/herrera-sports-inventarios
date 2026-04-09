@@ -1,0 +1,146 @@
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:black;
+color:white;
+}
+
+/* HEADER */
+header{
+text-align:center;
+padding:20px;
+background:#111;
+border-bottom:2px solid purple;
+}
+
+/* IMAGENES */
+.banner{
+display:flex;
+justify-content:center;
+gap:10px;
+padding:10px;
+}
+
+.banner img{
+width:30%;
+height:120px;
+object-fit:cover;
+border-radius:5px;
+}
+
+/* LOGIN */
+.login{
+width:320px;
+margin:30px auto;
+background:#111;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px purple;
+}
+
+.login h2{
+text-align:center;
+}
+
+label{
+display:block;
+margin-top:10px;
+}
+
+input{
+width:100%;
+padding:10px;
+margin-top:5px;
+background:#000;
+border:1px solid purple;
+color:white;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:10px;
+margin-top:15px;
+background:purple;
+border:none;
+color:white;
+font-weight:bold;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#a020f0;
+}
+
+.registro{
+text-align:center;
+margin-top:15px;
+}
+
+.registro a{
+color:violet;
+text-decoration:none;
+}
+
+footer{
+text-align:center;
+padding:10px;
+background:#111;
+margin-top:20px;
+border-top:2px solid purple;
+}
+.dashboard{
+width:90%;
+margin:20px auto;
+}
+
+.formulario{
+background:#111;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px purple;
+margin-bottom:20px;
+}
+
+.tabla{
+background:#111;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px purple;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+}
+
+th{
+background:purple;
+color:white;
+padding:10px;
+}
+
+td{
+padding:10px;
+border-bottom:1px solid #333;
+text-align:center;
+}
+
+.editar{
+background:#6a0dad;
+margin-right:5px;
+}
+
+.eliminar{
+background:#8b0000;
+}
+
+.logout{
+display:block;
+text-align:center;
+margin-top:20px;
+color:violet;
+text-decoration:none;
+}
